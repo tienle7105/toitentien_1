@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lê Quốc Tiến — Mechatronics Engineering Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Lê Quốc Tiến, a 21-year-old final-year Mechatronics Engineering student at Thuy Loi University based in Hanoi, Vietnam."
+  />
+
+  <!-- Fonts: Inter (with Vietnamese diacritics) & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Prevent theme flash before CSS renders -->
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = stored || (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Lê Quốc Tiến — Home">
+        <span class="brand-mark" aria-hidden="true">LQT</span>
+        <span class="brand-name">Lê Quốc Tiến</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
+          <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a class="nav-link" href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a class="nav-link" href="#achievements" data-i18n="nav.achievements">Awards</a></li>
+          <li><a class="nav-link" href="#credentials" data-i18n="nav.credentials">Certificates</a></li>
+          <li><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang-option="vi"
+            aria-pressed="false"
+            aria-label="Chuyển sang Tiếng Việt"
+          >
+            VI
+          </button>
+          <button
+            type="button"
+            class="lang-btn is-active"
+            data-lang-option="en"
+            aria-pressed="true"
+            aria-label="Switch to English"
+          >
+            EN
+          </button>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg
+            class="icon icon-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg
+            class="icon icon-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <svg
+            class="icon icon-menu"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg
+            class="icon icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.status">Final-Year Mechatronics Engineering Student</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title">Lê Quốc Tiến</h1>
+
+        <p class="hero-subtitle" data-i18n-html="hero.subtitle">
+          Final-year <strong>Mechatronics Engineering</strong> student at
+          <strong>Thuy Loi University</strong>, focused on bridging mechanical design,
+          electronics, and embedded control into practical engineering systems.
+        </p>
+
+        <ul class="hero-meta" aria-label="Key details">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span data-i18n="hero.location">Hanoi, Vietnam</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            <span data-i18n="hero.university">Thuy Loi University</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span data-i18n="hero.age">21 Years Old</span>
+          </li>
+        </ul>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Explore Projects</a>
+          <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="about.eyebrow">01 / About</p>
+          <h2 id="about-heading" class="section-title" data-i18n="about.title">A bit about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-body">
+            <p data-i18n-html="about.p1">
+              Hi, I’m <strong>Lê Quốc Tiến</strong>, a 21-year-old final-year student pursuing
+              a degree in <strong>Mechatronics Engineering</strong> at
+              <strong>Thuy Loi University</strong> in Hanoi, Vietnam.
+            </p>
+            <p data-i18n="about.p2">
+              My studies sit at the intersection of mechanics, electronics, and software. I enjoy
+              understanding how physical hardware interacts with control logic—from designing
+              mechanical structures and wiring circuits to writing code that brings systems to life.
+            </p>
+            <p data-i18n="about.p3">
+              As I approach graduation, I’m building out my engineering portfolio, refining my
+              hands-on skills, and looking forward to contributing to real-world automation,
+              robotics, and embedded engineering projects.
+            </p>
+          </div>
+
+          <aside class="card facts-card" aria-label="Quick profile facts">
+            <h3 class="card-kicker" data-i18n="about.profileKicker">Profile</h3>
+            <dl class="facts-list">
+              <div class="fact-row">
+                <dt data-i18n="about.facts.nameLabel">Name</dt>
+                <dd>Lê Quốc Tiến</dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="about.facts.ageLabel">Age</dt>
+                <dd>21</dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="about.facts.locationLabel">Location</dt>
+                <dd data-i18n="about.facts.locationValue">Hanoi, Vietnam</dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="about.facts.universityLabel">University</dt>
+                <dd data-i18n="about.facts.universityValue">Thuy Loi University</dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="about.facts.majorLabel">Major</dt>
+                <dd data-i18n="about.facts.majorValue">Mechatronics Engineering</dd>
+              </div>
+              <div class="fact-row">
+                <dt data-i18n="about.facts.statusLabel">Status</dt>
+                <dd data-i18n="about.facts.statusValue">Final-Year Student</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Placeholder Cards) -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="projects.eyebrow">02 / Projects</p>
+          <h2 id="projects-heading" class="section-title" data-i18n="projects.title">Selected Work</h2>
+          <p class="section-lead" data-i18n="projects.lead"></p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Placeholder Project 01 -->
+          <article class="card project-card">
+            <div class="project-thumb" aria-hidden="true">
+              <span class="thumb-code">EXAMPLE 1</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="badge" data-i18n="projects.badge">Example</span>
+                <span class="mono-meta">—</span>
+              </div>
+              <h3 class="project-title" data-i18n="projects.p1.title">Example 1</h3>
+              <p class="project-desc" data-i18n="projects.p1.desc"></p>
+            </div>
+          </article>
+
+          <!-- Placeholder Project 02 -->
+          <article class="card project-card">
+            <div class="project-thumb" aria-hidden="true">
+              <span class="thumb-code">EXAMPLE 2</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="badge" data-i18n="projects.badge">Example</span>
+                <span class="mono-meta">—</span>
+              </div>
+              <h3 class="project-title" data-i18n="projects.p2.title">Example 2</h3>
+              <p class="project-desc" data-i18n="projects.p2.desc"></p>
+            </div>
+          </article>
+
+          <!-- Placeholder Project 03 -->
+          <article class="card project-card">
+            <div class="project-thumb" aria-hidden="true">
+              <span class="thumb-code">EXAMPLE 3</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="badge" data-i18n="projects.badge">Example</span>
+                <span class="mono-meta">—</span>
+              </div>
+              <h3 class="project-title" data-i18n="projects.p3.title">Example 3</h3>
+              <p class="project-desc" data-i18n="projects.p3.desc"></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section (Placeholder Cards) -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="skills.eyebrow">03 / Skills</p>
+          <h2 id="skills-heading" class="section-title" data-i18n="skills.title">Technical Toolkit</h2>
+          <p class="section-lead" data-i18n="skills.lead"></p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <h3 class="skill-title" data-i18n="skills.s1.title">Example 1</h3>
+            <p class="skill-note" data-i18n="skills.s1.note"></p>
+          </div>
+
+          <div class="card skill-card">
+            <h3 class="skill-title" data-i18n="skills.s2.title">Example 2</h3>
+            <p class="skill-note" data-i18n="skills.s2.note"></p>
+          </div>
+
+          <div class="card skill-card">
+            <h3 class="skill-title" data-i18n="skills.s3.title">Example 3</h3>
+            <p class="skill-note" data-i18n="skills.s3.note"></p>
+          </div>
+
+          <div class="card skill-card">
+            <h3 class="skill-title" data-i18n="skills.s4.title">Example 4</h3>
+            <p class="skill-note" data-i18n="skills.s4.note"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Awards Section -->
+    <section class="section" id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="achievements.eyebrow">04 / Achievements &amp; Awards</p>
+          <h2 id="achievements-heading" class="section-title" data-i18n="achievements.title">
+            Achievements &amp; Awards
+          </h2>
+          <p class="section-lead" data-i18n="achievements.lead"></p>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid">
+          <!-- Placeholder Achievement 01 -->
+          <article class="card achievement-card" data-award-placeholder="true">
+            <div class="achievement-head">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                  <path d="M4 22h16"></path>
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                </svg>
+              </div>
+              <div class="achievement-meta">
+                <span class="badge badge-award" data-i18n="achievements.badgeAward">Award</span>
+                <span class="mono-meta">—</span>
+              </div>
+            </div>
+            <h3 class="achievement-title" data-i18n="achievements.a1.title">Example 1</h3>
+            <p class="achievement-org" data-i18n="achievements.a1.org"></p>
+            <p class="achievement-desc" data-i18n="achievements.a1.desc"></p>
+          </article>
+
+          <!-- Placeholder Achievement 02 -->
+          <article class="card achievement-card" data-award-placeholder="true">
+            <div class="achievement-head">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <div class="achievement-meta">
+                <span class="badge badge-scholarship" data-i18n="achievements.badgeScholarship">Scholarship</span>
+                <span class="mono-meta">—</span>
+              </div>
+            </div>
+            <h3 class="achievement-title" data-i18n="achievements.a2.title">Example 2</h3>
+            <p class="achievement-org" data-i18n="achievements.a2.org"></p>
+            <p class="achievement-desc" data-i18n="achievements.a2.desc"></p>
+          </article>
+
+          <!-- Placeholder Achievement 03 -->
+          <article class="card achievement-card" data-award-placeholder="true">
+            <div class="achievement-head">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div class="achievement-meta">
+                <span class="badge badge-honor" data-i18n="achievements.badgeHonor">Honor</span>
+                <span class="mono-meta">—</span>
+              </div>
+            </div>
+            <h3 class="achievement-title" data-i18n="achievements.a3.title">Example 3</h3>
+            <p class="achievement-org" data-i18n="achievements.a3.org"></p>
+            <p class="achievement-desc" data-i18n="achievements.a3.desc"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates & Extracurricular Activities Section -->
+    <section class="section" id="credentials" aria-labelledby="credentials-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="credentials.eyebrow">05 / Certificates &amp; Activities</p>
+          <h2 id="credentials-heading" class="section-title" data-i18n="credentials.title">
+            Certificates &amp; Extracurriculars
+          </h2>
+          <p class="section-lead" data-i18n="credentials.lead"></p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter certificates and activities">
+          <button
+            type="button"
+            class="filter-btn is-active"
+            role="tab"
+            aria-selected="true"
+            data-filter="all"
+            data-i18n="credentials.filters.all"
+          >
+            All
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            role="tab"
+            aria-selected="false"
+            data-filter="certificate"
+            data-i18n="credentials.filters.certificates"
+          >
+            Course Certificates
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            role="tab"
+            aria-selected="false"
+            data-filter="activity"
+            data-i18n="credentials.filters.activities"
+          >
+            Extracurricular Activities
+          </button>
+        </div>
+
+        <!-- Uploaded Items (rendered dynamically from localStorage) + Placeholders -->
+        <div class="credentials-grid" id="credentials-grid">
+          <!-- Placeholder Certificate 01 -->
+          <article class="card credential-card" data-category="certificate" data-placeholder="true">
+            <div class="credential-preview" aria-hidden="true">
+              <span class="thumb-code">EXAMPLE 1</span>
+            </div>
+            <div class="credential-body">
+              <div class="project-top">
+                <span class="badge" data-i18n="credentials.badgeCert">Certificate</span>
+                <span class="mono-meta">—</span>
+              </div>
+              <h3 class="credential-title" data-i18n="credentials.c1.title">Example 1</h3>
+              <p class="credential-org" data-i18n="credentials.c1.org"></p>
+              <p class="credential-desc" data-i18n="credentials.c1.desc"></p>
+            </div>
+          </article>
+
+          <!-- Placeholder Certificate 02 -->
+          <article class="card credential-card" data-category="certificate" data-placeholder="true">
+            <div class="credential-preview" aria-hidden="true">
+              <span class="thumb-code">EXAMPLE 2</span>
+            </div>
+            <div class="credential-body">
+              <div class="project-top">
+                <span class="badge" data-i18n="credentials.badgeCert">Certificate</span>
+                <span class="mono-meta">—</span>
+              </div>
+              <h3 class="credential-title" data-i18n="credentials.c2.title">Example 2</h3>
+              <p class="credential-org" data-i18n="credentials.c2.org"></p>
+              <p class="credential-desc" data-i18n="credentials.c2.desc"></p>
+            </div>
+          </article>
+
+          <!-- Placeholder Activity 01 -->
+          <article class="card credential-card" data-category="activity" data-placeholder="true">
+            <div class="credential-preview" aria-hidden="true">
+              <span class="thumb-code">EXAMPLE 3</span>
+            </div>
+            <div class="credential-body">
+              <div class="project-top">
+                <span class="badge badge-activity" data-i18n="credentials.badgeActivity">Activity</span>
+                <span class="mono-meta">—</span>
+              </div>
+              <h3 class="credential-title" data-i18n="credentials.a1.title">Example 3</h3>
+              <p class="credential-org" data-i18n="credentials.a1.org"></p>
+              <p class="credential-desc" data-i18n="credentials.a1.desc"></p>
+            </div>
+          </article>
+
+          <!-- Placeholder Activity 02 -->
+          <article class="card credential-card" data-category="activity" data-placeholder="true">
+            <div class="credential-preview" aria-hidden="true">
+              <span class="thumb-code">EXAMPLE 4</span>
+            </div>
+            <div class="credential-body">
+              <div class="project-top">
+                <span class="badge badge-activity" data-i18n="credentials.badgeActivity">Activity</span>
+                <span class="mono-meta">—</span>
+              </div>
+              <h3 class="credential-title" data-i18n="credentials.a2.title">Example 4</h3>
+              <p class="credential-org" data-i18n="credentials.a2.org"></p>
+              <p class="credential-desc" data-i18n="credentials.a2.desc"></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (Placeholder Details) -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="contact.eyebrow">06 / Contact</p>
+          <h2 id="contact-heading" class="section-title" data-i18n="contact.title">Get in touch</h2>
+          <p class="section-lead" data-i18n="contact.lead"></p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card">
+            <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
+            <span class="contact-value">—</span>
+          </div>
+
+          <div class="card contact-card">
+            <span class="contact-label" data-i18n="contact.githubLabel">GitHub</span>
+            <span class="contact-value">—</span>
+          </div>
+
+          <div class="card contact-card">
+            <span class="contact-label" data-i18n="contact.linkedinLabel">LinkedIn</span>
+            <span class="contact-value">—</span>
+          </div>
+
+          <div class="card contact-card">
+            <span class="contact-label" data-i18n="contact.locationLabel">Location</span>
+            <span class="contact-value" data-i18n="contact.locationValue">Hanoi, Vietnam</span>
+            <span class="contact-hint" data-i18n="contact.locationHint">Thuy Loi University · GMT+7</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="year">2026</span> Lê Quốc Tiến. <span data-i18n="footer.tagline">Built with a minimalist engineering focus.</span>
+      </p>
+      <a href="#top" class="back-to-top" data-i18n="footer.backToTop">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
