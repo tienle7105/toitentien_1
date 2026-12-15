@@ -23,6 +23,11 @@
       skip: "Skip to content",
       themeToDark: "Switch to dark mode",
       themeToLight: "Switch to light mode",
+      common: {
+        viewCert: "View certificate",
+        viewPdf: "Open PDF",
+        verify: "Verify",
+      },
       nav: {
         about: "About",
         projects: "Projects",
@@ -106,21 +111,16 @@
         lead: "",
         badgeAward: "Award",
         badgeScholarship: "Scholarship",
-        badgeHonor: "Honor",
+        badgeHonor: "Competition",
         a1: {
-          title: "Example 1",
-          org: "",
-          desc: "",
+          title: "Third Prize (Faculty Level) — 39th Student Scientific Research Conference",
+          org: "Thuy Loi University — Faculty of Mechanical Engineering",
+          desc: "Awarded Third Prize at the Faculty of Mechanical Engineering level during the 39th Student Scientific Research Conference (2025–2026).",
         },
         a2: {
-          title: "Example 2",
-          org: "",
-          desc: "",
-        },
-        a3: {
-          title: "Example 3",
-          org: "",
-          desc: "",
+          title: "36th National Olympiad in Mechanics — Theory of Mechanisms & Machines",
+          org: "Vietnam Association for Mechanics",
+          desc: "Represented Thuy Loi University at the 36th National Olympiad in Mechanics in the subject of Theory of Mechanisms and Machines.",
         },
       },
       credentials: {
@@ -135,22 +135,42 @@
           activities: "Extracurricular Activities",
         },
         c1: {
+          title: "AI Career Readiness Training (ASEAN Ahead)",
+          org: "ASEAN Foundation · Supported by LinkedIn",
+          desc: "Certificate of Completion for the AI Career Readiness Training program on ada.aseanfoundation.org.",
+        },
+        c2: {
+          title: "CS50x: Introduction to Computer Science",
+          org: "Harvard University (CS50)",
+          desc: "Completed Harvard’s CS50x curriculum including ten problem sets and one final project.",
+        },
+        c3: {
+          title: "Machine Learning Onramp",
+          org: "MathWorks Training Services",
+          desc: "Completed 100% of the self-paced Machine Learning Onramp training course.",
+        },
+        c4: {
+          title: "Claude 101",
+          org: "Anthropic",
+          desc: "Certificate of Completion issued by Anthropic (Certificate No: guntuuejqgdm).",
+        },
+        c5: {
+          title: "MATLAB Onramp",
+          org: "MathWorks Training Services",
+          desc: "Completed 100% of the self-paced MATLAB Onramp training course.",
+        },
+        c6: {
+          title: "CS50’s Introduction to Cybersecurity",
+          org: "Harvard University (CS50)",
+          desc: "Completed Harvard’s CS50 Introduction to Cybersecurity including five assignments and one final project.",
+        },
+        a1: {
           title: "Example 1",
           org: "",
           desc: "",
         },
-        c2: {
-          title: "Example 2",
-          org: "",
-          desc: "",
-        },
-        a1: {
-          title: "Example 3",
-          org: "",
-          desc: "",
-        },
         a2: {
-          title: "Example 4",
+          title: "Example 2",
           org: "",
           desc: "",
         },
@@ -179,6 +199,11 @@
       skip: "Chuyển đến nội dung chính",
       themeToDark: "Chuyển sang chế độ tối",
       themeToLight: "Chuyển sang chế độ sáng",
+      common: {
+        viewCert: "Xem chứng nhận",
+        viewPdf: "Mở PDF",
+        verify: "Xác thực",
+      },
       nav: {
         about: "Giới thiệu",
         projects: "Dự án",
@@ -262,21 +287,16 @@
         lead: "",
         badgeAward: "Giải thưởng",
         badgeScholarship: "Học bổng",
-        badgeHonor: "Danh hiệu",
+        badgeHonor: "Cuộc thi",
         a1: {
-          title: "Example 1",
-          org: "",
-          desc: "",
+          title: "Giải Ba cấp Khoa — Hội nghị Khoa học Sinh viên lần thứ 39",
+          org: "Trường Đại học Thủy Lợi — Khoa Cơ khí",
+          desc: "Khen tặng đạt giải Ba cấp Khoa Cơ khí tại Hội nghị Khoa học Sinh viên lần thứ 39, năm học 2025–2026.",
         },
         a2: {
-          title: "Example 2",
-          org: "",
-          desc: "",
-        },
-        a3: {
-          title: "Example 3",
-          org: "",
-          desc: "",
+          title: "Olympic Cơ học Toàn quốc lần thứ 36 — Môn Nguyên lý máy",
+          org: "Hội Cơ học Việt Nam — BTC Olympic Cơ học Toàn quốc",
+          desc: "Chứng nhận đại diện Trường Đại học Thủy Lợi tham dự kỳ thi Olympic Cơ học Toàn quốc lần thứ 36, môn Nguyên lý máy.",
         },
       },
       credentials: {
@@ -291,22 +311,42 @@
           activities: "Hoạt động ngoại khóa",
         },
         c1: {
+          title: "AI Career Readiness Training (ASEAN Ahead)",
+          org: "ASEAN Foundation · Hỗ trợ bởi LinkedIn",
+          desc: "Chứng nhận hoàn thành chương trình đào tạo AI Career Readiness Training trên nền tảng ada.aseanfoundation.org.",
+        },
+        c2: {
+          title: "CS50x: Nhập môn Khoa học Máy tính",
+          org: "Đại học Harvard (CS50)",
+          desc: "Hoàn thành khóa học CS50x của Đại học Harvard gồm 10 bài tập lập trình và 1 đồ án cuối khóa.",
+        },
+        c3: {
+          title: "Machine Learning Onramp",
+          org: "MathWorks Training Services",
+          desc: "Hoàn thành 100% khóa học tự học Machine Learning Onramp của MathWorks.",
+        },
+        c4: {
+          title: "Claude 101",
+          org: "Anthropic",
+          desc: "Chứng nhận hoàn thành khóa học Claude 101 do Anthropic cấp (Mã chứng nhận: guntuuejqgdm).",
+        },
+        c5: {
+          title: "MATLAB Onramp",
+          org: "MathWorks Training Services",
+          desc: "Hoàn thành 100% khóa học tự học MATLAB Onramp của MathWorks.",
+        },
+        c6: {
+          title: "CS50: Nhập môn An ninh mạng (Cybersecurity)",
+          org: "Đại học Harvard (CS50)",
+          desc: "Hoàn thành khóa học nhập môn An ninh mạng của Đại học Harvard gồm 5 bài tập và 1 đồ án cuối khóa.",
+        },
+        a1: {
           title: "Example 1",
           org: "",
           desc: "",
         },
-        c2: {
-          title: "Example 2",
-          org: "",
-          desc: "",
-        },
-        a1: {
-          title: "Example 3",
-          org: "",
-          desc: "",
-        },
         a2: {
-          title: "Example 4",
+          title: "Example 2",
           org: "",
           desc: "",
         },
@@ -514,16 +554,46 @@
     "(prefers-reduced-motion: reduce)"
   ).matches;
 
-  function updateScrollProgress() {
-    const maxScroll =
-      document.documentElement.scrollHeight - window.innerHeight;
-    const progress = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+  let cachedMaxScroll = 0;
+
+  function recalcMaxScroll() {
+    cachedMaxScroll = Math.max(
+      0,
+      document.documentElement.scrollHeight - window.innerHeight
+    );
+  }
+
+  function updateScrollProgress(y) {
+    const scrollY = typeof y === "number" ? y : window.scrollY;
+    const progress =
+      cachedMaxScroll > 0 ? Math.min(1, Math.max(0, scrollY / cachedMaxScroll)) : 0;
     root.style.setProperty("--scroll-progress", progress.toFixed(4));
   }
 
+  recalcMaxScroll();
   updateScrollProgress();
-  window.addEventListener("scroll", updateScrollProgress, { passive: true });
-  window.addEventListener("resize", updateScrollProgress, { passive: true });
+
+  window.addEventListener(
+    "resize",
+    () => {
+      recalcMaxScroll();
+      updateScrollProgress();
+    },
+    { passive: true }
+  );
+  window.addEventListener("load", () => {
+    recalcMaxScroll();
+    updateScrollProgress();
+  });
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      requestAnimationFrame(() => {
+        recalcMaxScroll();
+        updateScrollProgress();
+      });
+    });
+  });
 
   if (!prefersReducedMotion) {
     root.classList.add("has-smooth-scroll");
@@ -534,12 +604,8 @@
     let lastTime = 0;
     let anchorAnim = null;
 
-    function getMaxScroll() {
-      return Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-    }
-
     function clampScroll(y) {
-      return Math.min(getMaxScroll(), Math.max(0, y));
+      return Math.min(cachedMaxScroll, Math.max(0, y));
     }
 
     function easeInOutCubic(t) {
@@ -563,7 +629,7 @@
         currentY = anchorAnim.startY + (anchorAnim.endY - anchorAnim.startY) * eased;
         targetY = currentY;
         window.scrollTo(0, currentY);
-        updateScrollProgress();
+        updateScrollProgress(currentY);
 
         if (t < 1) {
           rafId = requestAnimationFrame(tick);
@@ -571,30 +637,30 @@
           window.scrollTo(0, anchorAnim.endY);
           currentY = anchorAnim.endY;
           targetY = anchorAnim.endY;
-          updateScrollProgress();
+          updateScrollProgress(currentY);
           stopLoop();
         }
         return;
       }
 
-      const dt = lastTime ? Math.min(40, now - lastTime) : 16.67;
+      const dt = lastTime ? Math.min(32, now - lastTime) : 16.67;
       lastTime = now;
 
-      // Frame-rate independent exponential smoothing
-      const factor = 1 - Math.exp(-0.0085 * dt);
+      // Crisp, zero-lag frame-rate independent exponential smoothing
+      const factor = 1 - Math.exp(-0.0125 * dt);
       const diff = targetY - currentY;
 
-      if (Math.abs(diff) < 0.4) {
+      if (Math.abs(diff) < 0.35) {
         currentY = targetY;
         window.scrollTo(0, currentY);
-        updateScrollProgress();
+        updateScrollProgress(currentY);
         stopLoop();
         return;
       }
 
       currentY += diff * factor;
       window.scrollTo(0, currentY);
-      updateScrollProgress();
+      updateScrollProgress(currentY);
       rafId = requestAnimationFrame(tick);
     }
 
@@ -605,21 +671,30 @@
       }
     }
 
-    // Smooth mouse-wheel inertia scrolling
+    // Smooth mouse-wheel inertia (only for stepped mouse wheels; precision trackpads stay native GPU-smooth)
     window.addEventListener(
       "wheel",
       (event) => {
         if (event.ctrlKey || event.metaKey) return;
-        event.preventDefault();
 
-        // Cancel anchor glide if user takes over with the wheel
+        const isPrecisionTrackpad =
+          event.deltaMode === 0 &&
+          Math.abs(event.deltaY) < 40 &&
+          Math.abs(event.deltaY) > 0;
+
+        if (isPrecisionTrackpad && rafId === null) {
+          return;
+        }
+
+        event.preventDefault();
+        recalcMaxScroll();
+
         if (anchorAnim) {
           anchorAnim = null;
           currentY = window.scrollY;
           targetY = currentY;
         }
 
-        // Normalize delta across pixel / line / page wheel modes
         let deltaY = event.deltaY;
         if (event.deltaMode === 1) deltaY *= 32;
         else if (event.deltaMode === 2) deltaY *= window.innerHeight * 0.85;
@@ -629,19 +704,20 @@
           targetY = currentY;
         }
 
-        targetY = clampScroll(targetY + deltaY * 0.95);
+        targetY = clampScroll(targetY + deltaY * 0.92);
         startLoop();
       },
       { passive: false }
     );
 
-    // Keep synced when user drags scrollbar, uses keyboard, or touches screen
+    // Keep synced when user drags scrollbar, uses trackpad, keyboard, or touch
     window.addEventListener(
       "scroll",
       () => {
         if (rafId === null) {
           currentY = window.scrollY;
-          targetY = window.scrollY;
+          targetY = currentY;
+          updateScrollProgress(currentY);
         }
       },
       { passive: true }
@@ -681,6 +757,7 @@
         if (!targetEl) return;
 
         event.preventDefault();
+        recalcMaxScroll();
 
         const headerHeight =
           parseFloat(
@@ -697,7 +774,7 @@
               );
 
         const distance = Math.abs(destinationY - window.scrollY);
-        const duration = Math.min(900, Math.max(480, 420 + distance * 0.28));
+        const duration = Math.min(820, Math.max(420, 380 + distance * 0.24));
 
         stopLoop();
         anchorAnim = {
@@ -713,10 +790,14 @@
         }
       });
     });
+  } else {
+    window.addEventListener("scroll", () => updateScrollProgress(), {
+      passive: true,
+    });
   }
 
   /* ------------------------------------------------------------------------
-     Active Navigation Link & Subtle Scroll Reveal
+     Active Navigation Link & Bidirectional Smooth Scroll Reveal (Up & Down)
      ------------------------------------------------------------------------ */
   const sections = document.querySelectorAll("main section[id]");
   if ("IntersectionObserver" in window && sections.length > 0) {
@@ -741,16 +822,28 @@
     const revealTargets = document.querySelectorAll(
       ".section-header, .about-body, .card"
     );
+
     const revealObserver = new IntersectionObserver(
-      (entries, observer) => {
+      (entries) => {
         entries.forEach((entry) => {
+          const el = entry.target;
           if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
+            el.classList.add("is-visible");
+          } else {
+            // Reset offset direction based on where the element exited so scrolling
+            // back down or back up glides smoothly from the natural direction
+            const rect = entry.boundingClientRect;
+            if (rect.top >= window.innerHeight) {
+              el.style.setProperty("--reveal-offset", "18px");
+              el.classList.remove("is-visible");
+            } else if (rect.bottom <= 0) {
+              el.style.setProperty("--reveal-offset", "-18px");
+              el.classList.remove("is-visible");
+            }
           }
         });
       },
-      { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.06, rootMargin: "0px 0px -24px 0px" }
     );
 
     // Apply subtle stagger delay for cards inside each grid
@@ -760,7 +853,10 @@
       )
       .forEach((grid) => {
         grid.querySelectorAll(".card").forEach((card, index) => {
-          card.style.setProperty("--reveal-delay", `${Math.min(index * 75, 300)}ms`);
+          card.style.setProperty(
+            "--reveal-delay",
+            `${Math.min((index % 3) * 65, 195)}ms`
+          );
         });
       });
 
