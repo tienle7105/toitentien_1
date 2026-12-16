@@ -25,7 +25,7 @@
       themeToLight: "Switch to light mode",
       common: {
         viewCert: "View certificate",
-        viewPdf: "Open PDF",
+        close: "Close",
         verify: "Verify",
       },
       nav: {
@@ -89,20 +89,24 @@
         title: "Technical Toolkit",
         lead: "",
         s1: {
-          title: "Example 1",
-          note: "",
+          title: "AutoCAD (2D Drafting)",
+          note: "Creating and editing 2D technical drawings.",
         },
         s2: {
-          title: "Example 2",
-          note: "",
+          title: "SolidWorks (3D Modeling)",
+          note: "3D part modeling, assemblies, and mechanical design.",
         },
         s3: {
-          title: "Example 3",
-          note: "",
+          title: "Proteus (Circuit Design)",
+          note: "Circuit design and simulation.",
         },
         s4: {
-          title: "Example 4",
-          note: "",
+          title: "AI Tools",
+          note: "Using AI tools effectively for research, coding, and productivity.",
+        },
+        s5: {
+          title: "Computer & Office Skills",
+          note: "Strong computer proficiency and office software (Word, Excel, PowerPoint).",
         },
       },
       achievements: {
@@ -201,7 +205,7 @@
       themeToLight: "Chuyển sang chế độ sáng",
       common: {
         viewCert: "Xem chứng nhận",
-        viewPdf: "Mở PDF",
+        close: "Đóng",
         verify: "Xác thực",
       },
       nav: {
@@ -265,20 +269,24 @@
         title: "Bộ công cụ Kỹ thuật",
         lead: "",
         s1: {
-          title: "Example 1",
-          note: "",
+          title: "AutoCAD (Vẽ 2D)",
+          note: "Lập và chỉnh sửa bản vẽ kỹ thuật 2D.",
         },
         s2: {
-          title: "Example 2",
-          note: "",
+          title: "SolidWorks (Thiết kế 3D)",
+          note: "Mô hình hóa chi tiết 3D, lắp ráp và thiết kế cơ khí.",
         },
         s3: {
-          title: "Example 3",
-          note: "",
+          title: "Proteus (Thiết kế mạch)",
+          note: "Thiết kế và mô phỏng mạch điện tử.",
         },
         s4: {
-          title: "Example 4",
-          note: "",
+          title: "Công cụ AI",
+          note: "Sử dụng thành thạo các công cụ AI cho nghiên cứu, lập trình và công việc.",
+        },
+        s5: {
+          title: "Tin học & Văn phòng",
+          note: "Sử dụng máy tính tốt và thành thạo phần mềm văn phòng (Word, Excel, PowerPoint).",
         },
       },
       achievements: {
@@ -424,14 +432,16 @@
     filterButtons.forEach((btn) => {
       const isMatch = btn.getAttribute("data-filter") === filter;
       btn.classList.toggle("is-active", isMatch);
-      btn.setAttribute("aria-selected", String(isMatch));
+      btn.setAttribute("aria-pressed", String(isMatch));
     });
 
     if (!credentialsGrid) return;
     let visibleIdx = 0;
     credentialsGrid.querySelectorAll(".credential-card").forEach((card) => {
       const cat = card.getAttribute("data-category");
-      const show = filter === "all" || cat === filter;
+      const show =
+        !card.hasAttribute("data-placeholder") &&
+        (filter === "all" || cat === filter);
       card.hidden = !show;
       card.classList.remove("is-filtering-in");
       if (show) {
@@ -449,6 +459,70 @@
       applyFilter(filter);
     });
   });
+
+  /* ------------------------------------------------------------------------
+     Certificate Viewer (view-only modal, no download links)
+     Note: a static site cannot fully prevent saving an image; these are deterrents.
+     ------------------------------------------------------------------------ */
+  const certModal = document.getElementById("cert-modal");
+  const certContent = document.getElementById("cert-modal-content");
+  const certTitle = document.getElementById("cert-modal-title");
+  let certOpener = null;
+
+  function closeCert() {
+    if (!certModal || certModal.hidden) return;
+    certModal.hidden = true;
+    certContent.textContent = "";
+    document.body.style.overflow = "";
+    if (certOpener) certOpener.focus();
+  }
+
+  function openCert(src, title, opener) {
+    if (!certModal) return;
+    certOpener = opener;
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = title;
+    img.draggable = false;
+    certContent.textContent = "";
+    certContent.appendChild(img);
+    certTitle.textContent = title;
+    certModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    document.getElementById("cert-modal-close").focus();
+  }
+
+  document.querySelectorAll("[data-cert-src]").forEach((el) => {
+    el.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      const card = el.closest("article");
+      const heading = card && card.querySelector("h3");
+      openCert(
+        el.getAttribute("data-cert-src"),
+        heading ? heading.textContent.trim() : "Certificate",
+        el
+      );
+    });
+  });
+
+  if (certModal) {
+    certModal.addEventListener("click", (event) => {
+      if (event.target === certModal) closeCert();
+    });
+    document.getElementById("cert-modal-close").addEventListener("click", closeCert);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeCert();
+    });
+  }
+
+  // Block right-click save and dragging on certificate images
+  document
+    .querySelectorAll(".achievement-preview, .credential-preview, #cert-modal")
+    .forEach((el) => {
+      el.addEventListener("contextmenu", (event) => event.preventDefault());
+      el.addEventListener("dragstart", (event) => event.preventDefault());
+    });
 
   /* ------------------------------------------------------------------------
      Language Switcher (VI / EN)
@@ -676,6 +750,7 @@
       "wheel",
       (event) => {
         if (event.ctrlKey || event.metaKey) return;
+        if (certModal && !certModal.hidden) return;
 
         const isPrecisionTrackpad =
           event.deltaMode === 0 &&

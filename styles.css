@@ -957,19 +957,6 @@ button {
   margin-bottom: 0;
 }
 
-.upload-toggle-btn {
-  flex-shrink: 0;
-}
-
-.upload-panel {
-  padding: 24px;
-  margin-bottom: 28px;
-}
-
-.upload-panel[hidden] {
-  display: none;
-}
-
 .form-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1545,4 +1532,17 @@ a.contact-value:hover {
   .nav-link {
     padding: 10px 12px;
   }
+}
+
+/* Hidden placeholders / view-only certificates */
+[hidden] {
+  display: none !important;
+}
+
+.achievement-preview img,
+.credential-preview img,
+.modal-content img {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
 }

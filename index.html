@@ -17,6 +17,11 @@
     rel="stylesheet"
   />
 
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f172a%27/%3E%3Ctext x=%2732%27 y=%2740%27 font-family=%27Arial%27 font-size=%2722%27 font-weight=%27700%27 fill=%27white%27 text-anchor=%27middle%27%3ELQT%3C/text%3E%3C/svg%3E" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lê Quốc Tiến — Mechatronics Engineering Portfolio" />
+  <meta property="og:description" content="Personal portfolio of Lê Quốc Tiến, a final-year Mechatronics Engineering student at Thuy Loi University, Hanoi, Vietnam." />
+
   <link rel="stylesheet" href="styles.css" />
 
   <!-- Prevent theme flash before CSS renders -->
@@ -45,7 +50,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
         <ul class="nav-list">
           <li><a class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
-          <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li hidden><a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
           <li><a class="nav-link" href="#skills" data-i18n="nav.skills">Skills</a></li>
           <li><a class="nav-link" href="#achievements" data-i18n="nav.achievements">Awards</a></li>
           <li><a class="nav-link" href="#credentials" data-i18n="nav.credentials">Certificates</a></li>
@@ -202,7 +207,7 @@
         </ul>
 
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Explore Projects</a>
+          <a href="#projects" class="btn btn-primary" hidden data-i18n="hero.ctaProjects">Explore Projects</a>
           <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Contact Me</a>
         </div>
       </div>
@@ -269,7 +274,7 @@
     </section>
 
     <!-- Projects Section (Placeholder Cards) -->
-    <section class="section" id="projects" aria-labelledby="projects-heading">
+    <section class="section" id="projects" aria-labelledby="projects-heading" hidden>
       <div class="container">
         <div class="section-header">
           <p class="section-eyebrow" data-i18n="projects.eyebrow">02 / Projects</p>
@@ -337,23 +342,28 @@
 
         <div class="skills-grid">
           <div class="card skill-card">
-            <h3 class="skill-title" data-i18n="skills.s1.title">Example 1</h3>
+            <h3 class="skill-title" data-i18n="skills.s1.title">AutoCAD (2D Drafting)</h3>
             <p class="skill-note" data-i18n="skills.s1.note"></p>
           </div>
 
           <div class="card skill-card">
-            <h3 class="skill-title" data-i18n="skills.s2.title">Example 2</h3>
+            <h3 class="skill-title" data-i18n="skills.s2.title">SolidWorks (3D Modeling)</h3>
             <p class="skill-note" data-i18n="skills.s2.note"></p>
           </div>
 
           <div class="card skill-card">
-            <h3 class="skill-title" data-i18n="skills.s3.title">Example 3</h3>
+            <h3 class="skill-title" data-i18n="skills.s3.title">Proteus (Circuit Design)</h3>
             <p class="skill-note" data-i18n="skills.s3.note"></p>
           </div>
 
           <div class="card skill-card">
-            <h3 class="skill-title" data-i18n="skills.s4.title">Example 4</h3>
+            <h3 class="skill-title" data-i18n="skills.s4.title">AI Tools</h3>
             <p class="skill-note" data-i18n="skills.s4.note"></p>
+          </div>
+
+          <div class="card skill-card">
+            <h3 class="skill-title" data-i18n="skills.s5.title">Computer & Office Skills</h3>
+            <p class="skill-note" data-i18n="skills.s5.note"></p>
           </div>
         </div>
       </div>
@@ -373,17 +383,14 @@
         <div class="achievements-grid" id="achievements-grid">
           <!-- Achievement 01: Student Scientific Research Conference -->
           <article class="card achievement-card achievement-card-media">
-            <a
-              href="assets/NCKH_1.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="achievement-preview"
+            <a href="#" data-cert-src="assets/NCKH_1.jpg" class="achievement-preview"
               aria-label="View certificate: Third Prize — 39th Student Scientific Research Conference"
             >
               <img
-                src="assets/NCKH_1.png"
+                src="assets/NCKH_1.jpg"
                 alt="Giấy khen Giải Ba cấp Khoa — Hội nghị Khoa học Sinh viên lần thứ 39"
                 loading="lazy"
+                draggable="false"
                 decoding="async"
               />
             </a>
@@ -414,11 +421,7 @@
                 Awarded Third Prize at the Faculty of Mechanical Engineering level during the 39th Student Scientific Research Conference (2025–2026).
               </p>
               <div class="card-links">
-                <a
-                  href="assets/NCKH_1.png"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="mini-btn"
+                <a href="#" data-cert-src="assets/NCKH_1.jpg" class="mini-btn"
                   data-i18n="common.viewCert"
                 >
                   View certificate
@@ -429,17 +432,14 @@
 
           <!-- Achievement 02: 36th National Olympiad in Mechanics -->
           <article class="card achievement-card achievement-card-media">
-            <a
-              href="assets/Olympiad_certificate.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="achievement-preview"
+            <a href="#" data-cert-src="assets/Olympiad_certificate.jpg" class="achievement-preview"
               aria-label="View certificate: 36th National Olympiad in Mechanics"
             >
               <img
-                src="assets/Olympiad_certificate.png"
+                src="assets/Olympiad_certificate.jpg"
                 alt="Chứng nhận tham dự Olympic Cơ học Toàn quốc lần thứ 36 — Môn Nguyên lý máy"
                 loading="lazy"
+                draggable="false"
                 decoding="async"
               />
             </a>
@@ -466,11 +466,7 @@
                 Represented Thuy Loi University at the 36th National Olympiad in Mechanics in the subject of Theory of Mechanisms and Machines.
               </p>
               <div class="card-links">
-                <a
-                  href="assets/Olympiad_certificate.png"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="mini-btn"
+                <a href="#" data-cert-src="assets/Olympiad_certificate.jpg" class="mini-btn"
                   data-i18n="common.viewCert"
                 >
                   View certificate
@@ -494,12 +490,11 @@
         </div>
 
         <!-- Filter Tabs -->
-        <div class="filter-bar" role="tablist" aria-label="Filter certificates and activities">
+        <div class="filter-bar" role="group" aria-label="Filter certificates and activities">
           <button
             type="button"
             class="filter-btn is-active"
-            role="tab"
-            aria-selected="true"
+            aria-pressed="true"
             data-filter="all"
             data-i18n="credentials.filters.all"
           >
@@ -508,8 +503,7 @@
           <button
             type="button"
             class="filter-btn"
-            role="tab"
-            aria-selected="false"
+            aria-pressed="false"
             data-filter="certificate"
             data-i18n="credentials.filters.certificates"
           >
@@ -518,9 +512,8 @@
           <button
             type="button"
             class="filter-btn"
-            role="tab"
-            aria-selected="false"
-            data-filter="activity"
+            aria-pressed="false"
+            data-filter="activity" hidden
             data-i18n="credentials.filters.activities"
           >
             Extracurricular Activities
@@ -531,17 +524,14 @@
         <div class="credentials-grid" id="credentials-grid">
           <!-- Certificate 01 (Featured): Harvard CS50x -->
           <article class="card credential-card" data-category="certificate">
-            <a
-              href="assets/CS50x.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="credential-preview has-image"
+            <a href="#" data-cert-src="assets/CS50x.jpg" class="credential-preview has-image"
               aria-label="View certificate: CS50x Introduction to Computer Science"
             >
               <img
-                src="assets/CS50x.png"
+                src="assets/CS50x.jpg"
                 alt="Harvard University — CS50x Certificate"
                 loading="lazy"
+                draggable="false"
                 decoding="async"
               />
             </a>
@@ -560,11 +550,7 @@
                 Completed Harvard’s CS50x curriculum including ten problem sets and one final project.
               </p>
               <div class="card-links">
-                <a
-                  href="assets/CS50x.png"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="mini-btn"
+                <a href="#" data-cert-src="assets/CS50x.jpg" class="mini-btn"
                   data-i18n="common.viewCert"
                 >
                   View certificate
@@ -584,17 +570,14 @@
 
           <!-- Certificate 02 (Featured): Harvard CS50 Cybersecurity -->
           <article class="card credential-card" data-category="certificate">
-            <a
-              href="assets/CS50%20Cybersecurity.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="credential-preview has-image"
+            <a href="#" data-cert-src="assets/CS50%20Cybersecurity.jpg" class="credential-preview has-image"
               aria-label="View certificate: CS50 Introduction to Cybersecurity"
             >
               <img
-                src="assets/CS50%20Cybersecurity.png"
+                src="assets/CS50%20Cybersecurity.jpg"
                 alt="Harvard University — CS50 Introduction to Cybersecurity Certificate"
                 loading="lazy"
+                draggable="false"
                 decoding="async"
               />
             </a>
@@ -613,11 +596,7 @@
                 Completed Harvard’s CS50 Introduction to Cybersecurity including five assignments and one final project.
               </p>
               <div class="card-links">
-                <a
-                  href="assets/CS50%20Cybersecurity.png"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="mini-btn"
+                <a href="#" data-cert-src="assets/CS50%20Cybersecurity.jpg" class="mini-btn"
                   data-i18n="common.viewCert"
                 >
                   View certificate
@@ -637,17 +616,14 @@
 
           <!-- Certificate 03: ASEAN AI Career Readiness Training -->
           <article class="card credential-card" data-category="certificate">
-            <a
-              href="assets/ASEAN_AI_Career_Readiness_Training.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="credential-preview has-image"
+            <a href="#" data-cert-src="assets/ASEAN_AI_Career_Readiness_Training.png" class="credential-preview has-image"
               aria-label="View certificate: AI Career Readiness Training"
             >
               <img
                 src="assets/ASEAN_AI_Career_Readiness_Training.png"
                 alt="ASEAN Foundation — AI Career Readiness Training Certificate"
                 loading="lazy"
+                draggable="false"
                 decoding="async"
               />
             </a>
@@ -666,11 +642,7 @@
                 Certificate of Completion for the AI Career Readiness Training program on ada.aseanfoundation.org.
               </p>
               <div class="card-links">
-                <a
-                  href="assets/ASEAN_AI_Career_Readiness_Training.png"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="mini-btn"
+                <a href="#" data-cert-src="assets/ASEAN_AI_Career_Readiness_Training.png" class="mini-btn"
                   data-i18n="common.viewCert"
                 >
                   View certificate
@@ -681,17 +653,14 @@
 
           <!-- Certificate 04: Anthropic Claude 101 -->
           <article class="card credential-card" data-category="certificate">
-            <a
-              href="assets/Claude_101_Anthropic.jpg"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="credential-preview has-image"
+            <a href="#" data-cert-src="assets/Claude_101_Anthropic.jpg" class="credential-preview has-image"
               aria-label="View certificate: Claude 101 by Anthropic"
             >
               <img
                 src="assets/Claude_101_Anthropic.jpg"
                 alt="Anthropic — Claude 101 Certificate"
                 loading="lazy"
+                draggable="false"
                 decoding="async"
               />
             </a>
@@ -710,11 +679,7 @@
                 Certificate of Completion issued by Anthropic (Certificate No: guntuuejqgdm).
               </p>
               <div class="card-links">
-                <a
-                  href="assets/Claude_101_Anthropic.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="mini-btn"
+                <a href="#" data-cert-src="assets/Claude_101_Anthropic.jpg" class="mini-btn"
                   data-i18n="common.viewCert"
                 >
                   View certificate
@@ -725,17 +690,14 @@
 
           <!-- Certificate 05: MathWorks Machine Learning Onramp -->
           <article class="card credential-card" data-category="certificate">
-            <a
-              href="assets/Machine%20Learning%20Onramp.jpg"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="credential-preview has-image"
+            <a href="#" data-cert-src="assets/Machine%20Learning%20Onramp.jpg" class="credential-preview has-image"
               aria-label="View certificate: Machine Learning Onramp"
             >
               <img
                 src="assets/Machine%20Learning%20Onramp.jpg"
                 alt="MathWorks — Machine Learning Onramp Certificate"
                 loading="lazy"
+                draggable="false"
                 decoding="async"
               />
             </a>
@@ -754,11 +716,7 @@
                 Completed 100% of the self-paced Machine Learning Onramp training course.
               </p>
               <div class="card-links">
-                <a
-                  href="assets/Machine%20Learning%20Onramp.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="mini-btn"
+                <a href="#" data-cert-src="assets/Machine%20Learning%20Onramp.jpg" class="mini-btn"
                   data-i18n="common.viewCert"
                 >
                   View certificate
@@ -769,17 +727,14 @@
 
           <!-- Certificate 06: MathWorks MATLAB Onramp -->
           <article class="card credential-card" data-category="certificate">
-            <a
-              href="assets/MATLAB%20Onramp.jpg"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="credential-preview has-image"
+            <a href="#" data-cert-src="assets/MATLAB%20Onramp.jpg" class="credential-preview has-image"
               aria-label="View certificate: MATLAB Onramp"
             >
               <img
                 src="assets/MATLAB%20Onramp.jpg"
                 alt="MathWorks — MATLAB Onramp Certificate"
                 loading="lazy"
+                draggable="false"
                 decoding="async"
               />
             </a>
@@ -798,11 +753,7 @@
                 Completed 100% of the self-paced MATLAB Onramp training course.
               </p>
               <div class="card-links">
-                <a
-                  href="assets/MATLAB%20Onramp.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="mini-btn"
+                <a href="#" data-cert-src="assets/MATLAB%20Onramp.jpg" class="mini-btn"
                   data-i18n="common.viewCert"
                 >
                   View certificate
@@ -889,6 +840,16 @@
       <a href="#top" class="back-to-top" data-i18n="footer.backToTop">Back to top &uarr;</a>
     </div>
   </footer>
+  <!-- Certificate viewer (view only, no download links) -->
+  <div class="modal-backdrop" id="cert-modal" role="dialog" aria-modal="true" aria-label="Certificate preview" hidden>
+    <div class="card modal-dialog">
+      <div class="modal-header">
+        <h2 class="modal-title" id="cert-modal-title"></h2>
+        <button type="button" class="mini-btn" id="cert-modal-close" data-i18n="common.close">Close</button>
+      </div>
+      <div class="modal-content" id="cert-modal-content"></div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
